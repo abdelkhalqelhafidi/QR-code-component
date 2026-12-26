@@ -28,4 +28,5 @@ Your challenge is to build out this QR code component and get it looking as clos
 
  ## css 
  -- in use desplay flex all content column and center 
-3 
+## media 
+-- responsive change  page bassed any open site  desktop or mobile
