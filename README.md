@@ -9,7 +9,7 @@
 ## Welcome! 👋
 thanke you an share small challenge in site frontend mentore
 
-[Frontend Mentor](https://www.frontendmentor.io/) challenges help you improve your coding skills by building realistic projects.
+[Frontend Mentor](https://abdelkhalqelhafidi.github.io/QR-code-component/) challenges help you improve your coding skills by building realistic projects.
 
 **To do this challenge, you need a basic understanding of HTML and CSS.**
 
